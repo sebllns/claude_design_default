@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Sample talk</title>
+<link rel="stylesheet" href="../project/tokens.css">
+<link rel="stylesheet" href="../project/components/bundle.css">
+<style>
+  @media screen {
+    body { background: var(--grid); }
+    .slide { margin: var(--space-3) auto; }
+  }
+</style>
+
+<section class="slide slide-dark slide-title">
+  <!-- Logo slot: <img class="logo" src="your-logo.svg" alt="Organization"> -->
+  <div class="cover-body">
+    <h1>Title of the talk, on one or two lines</h1>
+    <div class="bar"></div>
+    <p class="lead">Subtitle on one line</p>
+    <p class="meta">Speaker name, Affiliation</p>
+  </div>
+  <p class="event">Event name, 1 January 2030</p>
+</section>
+
+<section class="slide">
+  <header class="slide-header">
+    <h2>Agenda</h2>
+  </header>
+  <div class="slide-body">
+    <ol class="agenda">
+      <li>Context</li>
+      <li>Method</li>
+      <li>Results</li>
+      <li>Discussion</li>
+      <li>Conclusion</li>
+    </ol>
+  </div>
+  <footer class="slide-footer">
+    <span>1 January 2030</span>
+    <span class="progress" role="img" aria-label="Section 1 of 5"><i class="current"></i><i class="pending"></i><i class="pending"></i><i class="pending"></i><i class="pending"></i></span>
+    <span class="end"><span class="page">2</span></span>
+  </footer>
+</section>
+
+<section class="slide slide-dark">
+  <div class="cover-body">
+    <p class="number">02</p>
+    <h2>Method</h2>
+    <div class="bar"></div>
+  </div>
+</section>
+
+<section class="slide">
+  <header class="slide-header">
+    <h2>Title of the slide</h2>
+    <p>Optional subtitle on one line</p>
+  </header>
+  <div class="slide-body">
+    <ul class="list">
+      <li>First-level item, for the main points
+        <ul>
+          <li>Second-level item, for a detail
+            <ul>
+              <li>Third-level item, to use sparingly</li>
+            </ul>
+          </li>
+        </ul>
+      </li>
+      <li>Another point, with <strong>bold</strong> for emphasis</li>
+      <li>A last point on one line</li>
+    </ul>
+    <p class="source">Source: author, year</p>
+  </div>
+  <footer class="slide-footer">
+    <span>1 January 2030</span>
+    <span class="progress" role="img" aria-label="Section 2 of 5"><i class="done"></i><i class="current"></i><i class="pending"></i><i class="pending"></i><i class="pending"></i></span>
+    <span class="end"><span class="page">4</span></span>
+  </footer>
+</section>
+
+<section class="slide">
+  <header class="slide-header">
+    <h2>Two columns</h2>
+    <p>Text on the left, boxes on the right</p>
+  </header>
+  <div class="slide-body">
+    <div class="columns">
+      <div>
+        <ul class="list">
+          <li>First-level item, for the main points
+            <ul>
+              <li>Second-level item, for a detail
+                <ul>
+                  <li>Third-level item, to use sparingly</li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+          <li>Another point, with <strong>bold</strong> for emphasis</li>
+          <li>A last point on one line</li>
+        </ul>
+      </div>
+      <div>
+        <div class="block">
+          <h3 class="block-title">Definition</h3>
+          <div class="block-body">A block isolates a definition, a setup or a result in two or three lines.</div>
+        </div>
+        <div class="block block-alert">
+          <h3 class="block-title">Key question</h3>
+          <div class="block-body">An alert carries the one point of the slide that must not be missed.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <footer class="slide-footer">
+    <span>1 January 2030</span>
+    <span class="progress" role="img" aria-label="Section 2 of 5"><i class="done"></i><i class="current"></i><i class="pending"></i><i class="pending"></i><i class="pending"></i></span>
+    <span class="end"><span class="page">5</span></span>
+  </footer>
+</section>
+
+<section class="slide">
+  <header class="slide-header">
+    <h2>A diagram</h2>
+    <p>Decision and main path</p>
+  </header>
+  <div class="slide-body">
+    <svg class="flow" viewBox="0 0 1040 300" role="img" aria-label="Flow diagram: input, then a test; yes leads to a direct result, no leads to processing, then output">
+      <path class="edge" d="M222 80H398"/><path class="arrow" d="M410 80l-12 -7v14z"/>
+      <path class="edge" d="M630 80H806"/><path class="arrow" d="M818 80l-12 -7v14z"/>
+      <path class="edge" d="M520 150V223"/><path class="arrow" d="M520 235l-7 -12h14z"/>
+      <path class="edge" d="M630 265H806"/><path class="arrow" d="M818 265l-12 -7v14z"/>
+      <rect class="node" x="2" y="50" width="220" height="60"/><text x="112" y="80">Input</text>
+      <path class="node decision" d="M520 10L630 80L520 150L410 80Z"/><text x="520" y="80">Test?</text>
+      <text class="edge-label" x="718" y="62">yes</text>
+      <text class="edge-label" x="544" y="190">no</text>
+      <rect class="node accent" x="818" y="50" width="220" height="60"/><text class="on-accent" x="928" y="80">Direct result</text>
+      <rect class="node warm" x="410" y="235" width="220" height="60"/><text x="520" y="265">Processing</text>
+      <rect class="node" x="818" y="235" width="220" height="60"/><text x="928" y="265">Output</text>
+    </svg>
+    <p class="banner">One conclusion, in one sentence</p>
+  </div>
+  <footer class="slide-footer">
+    <span>1 January 2030</span>
+    <span class="progress" role="img" aria-label="Section 2 of 5"><i class="done"></i><i class="current"></i><i class="pending"></i><i class="pending"></i><i class="pending"></i></span>
+    <span class="end"><span class="page">6</span></span>
+  </footer>
+</section>
+
+<section class="slide">
+  <header class="slide-header">
+    <h2>A panel</h2>
+    <p>Code or configuration beside its explanation</p>
+  </header>
+  <div class="slide-body">
+    <div class="columns">
+      <div>
+        <div class="panel">
+          <h3 class="panel-title">config.yaml</h3>
+          <div class="panel-body">
+            <pre>input: data.csv
+steps: 3
+output: result.json</pre>
+          </div>
+        </div>
+      </div>
+      <div>
+        <ul class="list">
+          <li>First-level item, for the main points
+            <ul>
+              <li>Second-level item, for a detail
+                <ul>
+                  <li>Third-level item, to use sparingly</li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+          <li>Another point, with <strong>bold</strong> for emphasis</li>
+          <li>A last point on one line</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <footer class="slide-footer">
+    <span>1 January 2030</span>
+    <span class="progress" role="img" aria-label="Section 2 of 5"><i class="done"></i><i class="current"></i><i class="pending"></i><i class="pending"></i><i class="pending"></i></span>
+    <span class="end"><span class="page">7</span></span>
+  </footer>
+</section>
+
+<section class="slide slide-dark">
+  <div class="cover-body">
+    <p class="number">03</p>
+    <h2>Results</h2>
+    <div class="bar"></div>
+  </div>
+</section>
+
+<section class="slide">
+  <header class="slide-header">
+    <h2>A table</h2>
+    <p>Numbers are placeholders</p>
+  </header>
+  <div class="slide-body">
+    <table class="table">
+      <caption>Placeholder values</caption>
+      <thead>
+        <tr><th scope="col">Case</th><th scope="col" class="num">Time (s)</th><th scope="col" class="num">Memory (MB)</th><th scope="col" class="num">Speed-up</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Option A</th><td class="num">10.0</td><td class="num">100</td><td class="num">1.0</td></tr>
+        <tr><th scope="row">Option B</th><td class="num">20.0</td><td class="num">200</td><td class="num">2.0</td></tr>
+        <tr><th scope="row">Option C</th><td class="num">30.0</td><td class="num">300</td><td class="num best">3.0</td></tr>
+      </tbody>
+    </table>
+    <div class="block block-alert">
+      <h3 class="block-title">Key question</h3>
+      <div class="block-body">An alert carries the one point of the slide that must not be missed.</div>
+    </div>
+  </div>
+  <footer class="slide-footer">
+    <span>1 January 2030</span>
+    <span class="progress" role="img" aria-label="Section 3 of 5"><i class="done"></i><i class="done"></i><i class="current"></i><i class="pending"></i><i class="pending"></i></span>
+    <span class="end"><span class="page">9</span></span>
+  </footer>
+</section>
+
+<section class="slide">
+  <header class="slide-header">
+    <h2>A chart</h2>
+    <p>Numbers are placeholders</p>
+  </header>
+  <div class="slide-body">
+    <svg class="chart" viewBox="0 0 1040 390" role="img" aria-label="Line chart with placeholder values: series A rises from 20 to 90, series B from 15 to 40">
+      <line class="gridline" x1="80" y1="245" x2="880" y2="245"/>
+      <line class="gridline" x1="80" y1="170" x2="880" y2="170"/>
+      <line class="gridline" x1="80" y1="95" x2="880" y2="95"/>
+      <line class="gridline" x1="80" y1="20" x2="880" y2="20"/>
+      <path class="axis" d="M80 20V320H880" fill="none"/>
+      <text x="68" y="326" text-anchor="end">0</text>
+      <text x="68" y="251" text-anchor="end">25</text>
+      <text x="68" y="176" text-anchor="end">50</text>
+      <text x="68" y="101" text-anchor="end">75</text>
+      <text x="68" y="26" text-anchor="end">100</text>
+      <text x="80" y="346" text-anchor="middle">1</text>
+      <text x="240" y="346" text-anchor="middle">2</text>
+      <text x="400" y="346" text-anchor="middle">3</text>
+      <text x="560" y="346" text-anchor="middle">4</text>
+      <text x="720" y="346" text-anchor="middle">5</text>
+      <text x="880" y="346" text-anchor="middle">6</text>
+      <text x="480" y="378" text-anchor="middle">Horizontal axis (unit)</text>
+      <polyline class="series series-1" points="80,260 240,215 400,170 560,134 720,95 880,50"/>
+      <g class="points-1"><circle cx="80" cy="260" r="6"/><circle cx="240" cy="215" r="6"/><circle cx="400" cy="170" r="6"/><circle cx="560" cy="134" r="6"/><circle cx="720" cy="95" r="6"/><circle cx="880" cy="50" r="6"/></g>
+      <text class="end-label" x="898" y="56">Series A</text>
+      <polyline class="series series-2" points="80,275 240,260 400,242 560,230 720,212 880,200"/>
+      <g class="points-2"><circle cx="80" cy="275" r="6"/><circle cx="240" cy="260" r="6"/><circle cx="400" cy="242" r="6"/><circle cx="560" cy="230" r="6"/><circle cx="720" cy="212" r="6"/><circle cx="880" cy="200" r="6"/></g>
+      <text class="end-label" x="898" y="206">Series B</text>
+    </svg>
+  </div>
+  <footer class="slide-footer">
+    <span>1 January 2030</span>
+    <span class="progress" role="img" aria-label="Section 3 of 5"><i class="done"></i><i class="done"></i><i class="current"></i><i class="pending"></i><i class="pending"></i></span>
+    <span class="end"><span class="page">10</span></span>
+  </footer>
+</section>
+
+<section class="slide">
+  <header class="slide-header">
+    <h2>Key figures</h2>
+    <p>Numbers are placeholders</p>
+  </header>
+  <div class="slide-body">
+    <div class="columns-3">
+      <div class="stat">
+        <p class="stat-value">00%</p>
+        <p class="stat-label">first measure</p>
+      </div>
+      <div class="stat">
+        <p class="stat-value">00 ms</p>
+        <p class="stat-label">second measure</p>
+      </div>
+      <div class="stat">
+        <p class="stat-value">0.0x</p>
+        <p class="stat-label">third measure</p>
+      </div>
+    </div>
+    <div class="block">
+      <h3 class="block-title">Definition</h3>
+      <div class="block-body">A block isolates a definition, a setup or a result in two or three lines.</div>
+    </div>
+    <p class="banner">One conclusion, in one sentence</p>
+  </div>
+  <footer class="slide-footer">
+    <span>1 January 2030</span>
+    <span class="progress" role="img" aria-label="Section 5 of 5"><i class="done"></i><i class="done"></i><i class="done"></i><i class="done"></i><i class="current"></i></span>
+    <span class="end"><span class="page">11</span></span>
+  </footer>
+</section>
+
+<section class="slide slide-dark">
+  <div class="cover-body">
+    <h2>Questions?</h2>
+    <div class="bar"></div>
+    <p class="lead">One sentence the audience should remember.</p>
+    <p class="meta">Speaker name, name@example.com</p>
+  </div>
+</section>
+</html>

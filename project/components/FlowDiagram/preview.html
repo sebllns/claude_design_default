@@ -1,0 +1,23 @@
+<!-- @dsCard group="Elements" height=450 width=1280 subtitle="" -->
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>FlowDiagram</title>
+<link rel="stylesheet" href="../../tokens.css">
+<link rel="stylesheet" href="../bundle.css">
+<div class="ts" style="padding: var(--space-4)">
+  <svg class="flow" viewBox="0 0 1040 300" role="img" aria-label="Flow diagram: input, then a test; yes leads to a direct result, no leads to processing, then output">
+    <path class="edge" d="M222 80H398"/><path class="arrow" d="M410 80l-12 -7v14z"/>
+    <path class="edge" d="M630 80H806"/><path class="arrow" d="M818 80l-12 -7v14z"/>
+    <path class="edge" d="M520 150V223"/><path class="arrow" d="M520 235l-7 -12h14z"/>
+    <path class="edge" d="M630 265H806"/><path class="arrow" d="M818 265l-12 -7v14z"/>
+    <rect class="node" x="2" y="50" width="220" height="60"/><text x="112" y="80">Input</text>
+    <path class="node decision" d="M520 10L630 80L520 150L410 80Z"/><text x="520" y="80">Test?</text>
+    <text class="edge-label" x="718" y="62">yes</text>
+    <text class="edge-label" x="544" y="190">no</text>
+    <rect class="node accent" x="818" y="50" width="220" height="60"/><text class="on-accent" x="928" y="80">Direct result</text>
+    <rect class="node warm" x="410" y="235" width="220" height="60"/><text x="520" y="265">Processing</text>
+    <rect class="node" x="818" y="235" width="220" height="60"/><text x="928" y="265">Output</text>
+  </svg>
+</div>
+</html>

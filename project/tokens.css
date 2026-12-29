@@ -1,0 +1,48 @@
+/* Talk Slides - generated from tokens.json */
+@font-face { font-family: "Inria Sans"; src: url("fonts/InriaSans-Regular.ttf"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "Inria Sans"; src: url("fonts/InriaSans-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Inria Sans"; src: url("fonts/InriaSans-Bold.ttf"); font-weight: 700; font-style: normal; }
+@font-face { font-family: "Inria Sans"; src: url("fonts/InriaSans-BoldItalic.ttf"); font-weight: 700; font-style: italic; }
+@font-face { font-family: "IBM Plex Mono"; src: url("fonts/IBMPlexMono-Regular.ttf"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "IBM Plex Mono"; src: url("fonts/IBMPlexMono-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "IBM Plex Mono"; src: url("fonts/IBMPlexMono-Bold.ttf"); font-weight: 700; font-style: normal; }
+@font-face { font-family: "IBM Plex Mono"; src: url("fonts/IBMPlexMono-BoldItalic.ttf"); font-weight: 700; font-style: italic; }
+:root {
+  --paper: #ffffff;
+  --ink: #182033;
+  --teal: #12837c;
+  --amber: #d67a2c;
+  --mist: #eef1f5;
+  --grey: #5c6575;
+  --grid: #c9cfd8;
+  --shadow-panel: 6px 6px 0 #182033;
+  --margin-x: 64px;
+  --margin-y: 50px;
+  --angle: 28px;
+  --stroke: 8px;
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 40px;
+  --radius-none: 0px;
+  --radius-sm: 6px;
+  --radius-md: 16px;
+  --size-number: 120px;
+  --size-display: 56px;
+  --size-title: 36px;
+  --size-label: 20px;
+  --size-lead: 30px;
+  --size-body: 26px;
+  --size-small: 22px;
+  --size-caption: 18px;
+  --font-sans: "Inria Sans", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "IBM Plex Mono", Menlo, Consolas, monospace;
+}
+.text-number { font-family: var(--font-mono); font-size: 120px; line-height: 1; font-weight: 700; }
+.text-display { font-family: var(--font-mono); font-size: 56px; line-height: 1.15; font-weight: 700; }
+.text-title { font-family: var(--font-mono); font-size: 36px; line-height: 1.2; font-weight: 700; }
+.text-label { font-family: var(--font-mono); font-size: 20px; line-height: 1.3; font-weight: 700; }
+.text-lead { font-family: var(--font-sans); font-size: 30px; line-height: 1.3; font-weight: 400; }
+.text-body { font-family: var(--font-sans); font-size: 26px; line-height: 1.4; font-weight: 400; }
+.text-small { font-family: var(--font-sans); font-size: 22px; line-height: 1.4; font-weight: 400; }
+.text-caption { font-family: var(--font-sans); font-size: 18px; line-height: 1.3; font-weight: 400; }

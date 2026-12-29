@@ -1,0 +1,36 @@
+<!-- @dsCard height=320 width=960 -->
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Cover</title>
+<link rel="stylesheet" href="../../tokens.css">
+<link rel="stylesheet" href="../bundle.css">
+<style>
+  .ds-cover { position: relative; width: 960px; height: 320px; background: var(--paper); overflow: hidden; }
+  .ds-cover svg { position: absolute; inset: 0; }
+  .ds-cover div { position: absolute; left: var(--space-4); bottom: var(--space-4); width: 432px; }
+  .ds-cover h1 { margin: 0; font: 700 96px/.95 var(--font-mono); color: var(--ink); }
+  .ds-cover p { margin: var(--space-2) 0 0; font: 400 14px/1.4 var(--font-sans); color: var(--grey); }
+  .ink { fill: var(--ink); } .teal { fill: var(--teal); } .amber { fill: var(--amber); } .mist { fill: var(--mist); }
+  .angle { fill: var(--paper); }
+</style>
+<div class="ds-cover">
+  <!--
+    Blocks: ink 240x320, teal 160x200, amber 160x40, mist 80x240
+    Arrangement: slide layout, dark area with a band, bleeding off the edges
+    Pattern: corner angle of the slide header, repeated on the ink block
+    Scales: angle (28px), stroke (8px), space-4 (40px), radius-none
+  -->
+  <svg viewBox="0 0 960 320" aria-hidden="true">
+    <rect class="mist" x="480" y="80" width="80" height="240"/>
+    <rect class="ink" x="560" width="240" height="320"/>
+    <rect class="teal" x="800" width="160" height="200"/>
+    <rect class="amber" x="800" y="280" width="160" height="40"/>
+    <path class="angle" d="M600 72h28v8h-20v20h-8z"/><path class="angle" d="M648 72h28v8h-20v20h-8z"/><path class="angle" d="M696 72h28v8h-20v20h-8z"/><path class="angle" d="M744 72h28v8h-20v20h-8z"/><path class="angle" d="M600 120h28v8h-20v20h-8z"/><path class="angle" d="M648 120h28v8h-20v20h-8z"/><path class="angle" d="M696 120h28v8h-20v20h-8z"/><path class="angle" d="M744 120h28v8h-20v20h-8z"/><path class="angle" d="M600 168h28v8h-20v20h-8z"/><path class="angle" d="M648 168h28v8h-20v20h-8z"/><path class="angle" d="M696 168h28v8h-20v20h-8z"/><path class="angle" d="M744 168h28v8h-20v20h-8z"/><path class="angle" d="M600 216h28v8h-20v20h-8z"/><path class="angle" d="M648 216h28v8h-20v20h-8z"/><path class="angle" d="M696 216h28v8h-20v20h-8z"/><path class="angle" d="M744 216h28v8h-20v20h-8z"/>
+  </svg>
+  <div>
+    <h1>Talk Slides</h1>
+    <p>Sober 16:9 slides for technical and academic talks.</p>
+  </div>
+</div>
+</html>
